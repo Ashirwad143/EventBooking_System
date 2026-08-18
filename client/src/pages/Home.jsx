@@ -17,6 +17,8 @@ const Home = () => {
 
     const fetchEvents = async () => {
         try {
+            // const { data } = await api.get(`/events?search=${search}`);
+            // setEvents(data);
             const { data } = await api.get(`/events?search=${search}`);
             setEvents(data);
         } catch (error) {
